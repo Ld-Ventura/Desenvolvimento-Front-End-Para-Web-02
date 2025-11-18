@@ -1,0 +1,334 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Cadastro na Salve o Planeta - Voluntários e Doadores">
+    <meta name="keywords" content="cadastro, voluntário, doador, inscrição">
+    <title>Cadastro - Salve o Planeta</title>
+    <link rel="stylesheet" href="../css/styles.css">
+</head>
+<body>
+    <header class="header">
+        <nav class="navbar">
+            <div class="nav-container">
+                <div class="logo">
+                    <h1>🌍 Salve o Planeta</h1>
+                </div>
+                <ul class="nav-links">
+                    <li><a href="index.html">Início</a></li>
+                    <li><a href="projetos.html">Projetos</a></li>
+                    <li><a href="cadastro.html" class="active">Cadastro</a></li>
+                </ul>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero">
+            <div class="hero-content">
+                <h2>Cadastro</h2>
+                <p>Junte-se à nossa comunidade e faça parte da mudança</p>
+            </div>
+            <img src="../images/cadastro-image.jpg" alt="Pessoas trabalhando juntas em projeto ambiental" class="hero-image">
+        </section>
+
+        <section class="form-section">
+            <div class="form-container">
+                <h2>Formulário de Cadastro</h2>
+                <p>Preencha os campos abaixo para se cadastrar como voluntário ou doador</p>
+
+                <form id="cadastroForm" method="POST" action="#" class="cadastro-form">
+                    <fieldset class="form-fieldset">
+                        <legend>Informações Pessoais</legend>
+                        
+                        <div class="form-group">
+                            <label for="nomeCompleto">Nome Completo *</label>
+                            <input 
+                                type="text" 
+                                id="nomeCompleto" 
+                                name="nomeCompleto" 
+                                placeholder="Digite seu nome completo"
+                                required
+                                minlength="3"
+                                maxlength="100"
+                                aria-describedby="nomeHelp"
+                            >
+                            <small id="nomeHelp">Mínimo 3 caracteres</small>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="email">E-mail *</label>
+                            <input 
+                                type="email" 
+                                id="email" 
+                                name="email" 
+                                placeholder="seu.email@exemplo.com"
+                                required
+                                aria-describedby="emailHelp"
+                            >
+                            <small id="emailHelp">Será usado para contato e confirmação</small>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="dataNascimento">Data de Nascimento *</label>
+                            <input 
+                                type="date" 
+                                id="dataNascimento" 
+                                name="dataNascimento" 
+                                required
+                                aria-describedby="dataHelp"
+                            >
+                            <small id="dataHelp">Você deve ter 18 anos ou mais</small>
+                        </div>
+                    </fieldset>
+
+                    <fieldset class="form-fieldset">
+                        <legend>Documentação</legend>
+                        
+                        <div class="form-group">
+                            <label for="cpf">CPF *</label>
+                            <input 
+                                type="text" 
+                                id="cpf" 
+                                name="cpf" 
+                                placeholder="000.000.000-00"
+                                required
+                                pattern="\d{3}\.\d{3}\.\d{3}-\d{2}"
+                                aria-describedby="cpfHelp"
+                            >
+                            <small id="cpfHelp">Formato: 000.000.000-00</small>
+                        </div>
+                    </fieldset>
+
+                    <fieldset class="form-fieldset">
+                        <legend>Informações de Contato</legend>
+                        
+                        <div class="form-group">
+                            <label for="telefone">Telefone *</label>
+                            <input 
+                                type="tel" 
+                                id="telefone" 
+                                name="telefone" 
+                                placeholder="(11) 99999-9999"
+                                required
+                                pattern="\(\d{2}\) \d{4,5}-\d{4}"
+                                aria-describedby="telefoneHelp"
+                            >
+                            <small id="telefoneHelp">Formato: (11) 99999-9999</small>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="endereco">Endereço *</label>
+                            <input 
+                                type="text" 
+                                id="endereco" 
+                                name="endereco" 
+                                placeholder="Rua, número e complemento"
+                                required
+                                minlength="5"
+                                maxlength="200"
+                                aria-describedby="enderecoHelp"
+                            >
+                            <small id="enderecoHelp">Rua, número e complemento</small>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="cep">CEP *</label>
+                            <input 
+                                type="text" 
+                                id="cep" 
+                                name="cep" 
+                                placeholder="01234-567"
+                                required
+                                pattern="\d{5}-\d{3}"
+                                aria-describedby="cepHelp"
+                            >
+                            <small id="cepHelp">Formato: 01234-567</small>
+                        </div>
+
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="cidade">Cidade *</label>
+                                <input 
+                                    type="text" 
+                                    id="cidade" 
+                                    name="cidade" 
+                                    placeholder="São Paulo"
+                                    required
+                                    minlength="2"
+                                    maxlength="50"
+                                >
+                            </div>
+
+                            <div class="form-group">
+                                <label for="estado">Estado *</label>
+                                <select id="estado" name="estado" required aria-describedby="estadoHelp">
+                                    <option value="">-- Selecione um estado --</option>
+                                    <option value="AC">Acre</option>
+                                    <option value="AL">Alagoas</option>
+                                    <option value="AP">Amapá</option>
+                                    <option value="AM">Amazonas</option>
+                                    <option value="BA">Bahia</option>
+                                    <option value="CE">Ceará</option>
+                                    <option value="DF">Distrito Federal</option>
+                                    <option value="ES">Espírito Santo</option>
+                                    <option value="GO">Goiás</option>
+                                    <option value="MA">Maranhão</option>
+                                    <option value="MT">Mato Grosso</option>
+                                    <option value="MS">Mato Grosso do Sul</option>
+                                    <option value="MG">Minas Gerais</option>
+                                    <option value="PA">Pará</option>
+                                    <option value="PB">Paraíba</option>
+                                    <option value="PR">Paraná</option>
+                                    <option value="PE">Pernambuco</option>
+                                    <option value="PI">Piauí</option>
+                                    <option value="RJ">Rio de Janeiro</option>
+                                    <option value="RN">Rio Grande do Norte</option>
+                                    <option value="RS">Rio Grande do Sul</option>
+                                    <option value="RO">Rondônia</option>
+                                    <option value="RR">Roraima</option>
+                                    <option value="SC">Santa Catarina</option>
+                                    <option value="SP">São Paulo</option>
+                                    <option value="SE">Sergipe</option>
+                                    <option value="TO">Tocantins</option>
+                                </select>
+                                <small id="estadoHelp">Selecione seu estado</small>
+                            </div>
+                        </div>
+                    </fieldset>
+
+                    <fieldset class="form-fieldset">
+                        <legend>Como você deseja participar? *</legend>
+                        
+                        <div class="form-group checkbox-group">
+                            <label>
+                                <input 
+                                    type="checkbox" 
+                                    name="participacao" 
+                                    value="voluntario"
+                                    id="voluntario"
+                                >
+                                Voluntário
+                            </label>
+                            <label>
+                                <input 
+                                    type="checkbox" 
+                                    name="participacao" 
+                                    value="doador"
+                                    id="doador"
+                                >
+                                Doador
+                            </label>
+                            <label>
+                                <input 
+                                    type="checkbox" 
+                                    name="participacao" 
+                                    value="ambos"
+                                    id="ambos"
+                                >
+                                Ambos
+                            </label>
+                        </div>
+                    </fieldset>
+
+                    <fieldset class="form-fieldset">
+                        <legend>Informações Adicionais</legend>
+                        
+                        <div class="form-group">
+                            <label for="mensagem">Mensagem (Opcional)</label>
+                            <textarea 
+                                id="mensagem" 
+                                name="mensagem" 
+                                placeholder="Conte-nos por que deseja participar..."
+                                rows="5"
+                                maxlength="500"
+                                aria-describedby="mensagemHelp"
+                            ></textarea>
+                            <small id="mensagemHelp">Máximo 500 caracteres</small>
+                        </div>
+
+                        <div class="form-group checkbox-group">
+                            <label>
+                                <input 
+                                    type="checkbox" 
+                                    name="termos" 
+                                    id="termos"
+                                    required
+                                >
+                                Concordo com os <a href="#" target="_blank">Termos de Serviço</a> *
+                            </label>
+                            <label>
+                                <input 
+                                    type="checkbox" 
+                                    name="privacidade" 
+                                    id="privacidade"
+                                    required
+                                >
+                                Concordo com a <a href="#" target="_blank">Política de Privacidade</a> *
+                            </label>
+                            <label>
+                                <input 
+                                    type="checkbox" 
+                                    name="newsletter" 
+                                    id="newsletter"
+                                >
+                                Desejo receber notícias e atualizações por e-mail
+                            </label>
+                        </div>
+                    </fieldset>
+
+                    <div class="form-actions">
+                        <button type="submit" class="btn-submit">Cadastrar</button>
+                        <button type="reset" class="btn-reset">Limpar Formulário</button>
+                    </div>
+
+                    <p class="form-note">* Campos obrigatórios</p>
+                </form>
+
+                <div id="successMessage" class="success-message" style="display: none;">
+                    <h3>Cadastro Realizado com Sucesso!</h3>
+                    <p>Obrigado por se cadastrar. Em breve entraremos em contato com você.</p>
+                    <a href="index.html" class="cta-button">Voltar à Página Inicial</a>
+                </div>
+            </div>
+        </section>
+
+        <section class="faq-section">
+            <div class="faq-container">
+                <h2>Perguntas Frequentes</h2>
+                
+                <article class="faq-item">
+                    <h3>Qual é a idade mínima para se cadastrar?</h3>
+                    <p>A idade mínima é 18 anos. Menores de idade podem participar com autorização dos responsáveis.</p>
+                </article>
+
+                <article class="faq-item">
+                    <h3>Meus dados estão seguros?</h3>
+                    <p>Sim! Todos os seus dados são criptografados e protegidos conforme a LGPD. Consulte nossa política de privacidade.</p>
+                </article>
+
+                <article class="faq-item">
+                    <h3>Posso mudar meus dados depois?</h3>
+                    <p>Sim, você pode atualizar seus dados a qualquer momento entrando em contato conosco.</p>
+                </article>
+
+                <article class="faq-item">
+                    <h3>Como faço para desistir?</h3>
+                    <p>Você pode solicitar a remoção de seus dados a qualquer momento enviando um e-mail para contato@salveoplaneta.org.br</p>
+                </article>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="footer-content">
+            <p>&copy; 2024 Salve o Planeta. Todos os direitos reservados.</p>
+            <p>Desenvolvido com ❤️ para um planeta melhor</p>
+        </div>
+    </footer>
+
+    <script src="../js/form-validation.js"></script>
+</body>
+</html>
+
