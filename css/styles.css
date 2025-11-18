@@ -110,7 +110,7 @@ body {
 
 .hero-image {
     flex: 1;
-    max-width: 100%;
+    max-width: 80%;
     height: auto;
     border-radius: 8px;
     box-shadow: var(--shadow);
